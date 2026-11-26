@@ -9,11 +9,11 @@
      CONFIG — edit this block to personalise the site
      ═══════════════════════════════════════════════════════════ */
   const CONFIG = {
-    email: 'hello@example.com',
-    socials: { behance: '', instagram: '', linkedin: '', dribbble: '' },
+    email: 'Totweva@gmail.com',
+    socials: { behance: 'https://www.behance.net/thethoughtweaver', instagram: 'https://www.instagram.com/kenny_thethoughtweaver', linkedin: 'https://www.linkedin.com/in/kenny-ojimba', dribbble: 'https://dribbble.com/thoughtweaver' },
 
     showreel: {
-      videoUrl: '',                 // e.g. 'assets/videos/showreel.mp4'
+      videoUrl: 'https://drive.google.com/file/d/11Cfn4_osp2TS2_AgLtG_rcHqbOEfV_3D/view?usp=sharing',                 // e.g. 'assets/videos/showreel.mp4'
       poster: '',                   // optional
     },
 
