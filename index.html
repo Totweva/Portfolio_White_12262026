@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Kenneth Ojimba — Design. Motion. Imagination.</title>
+<meta name="description" content="Kenneth Ojimba — multidisciplinary creative exploring the intersection of animation, illustration, storytelling, design thinking and technology." />
+<meta name="theme-color" content="#faf7f2" />
+<meta property="og:title" content="Kenneth Ojimba — Design. Motion. Imagination." />
+<meta property="og:description" content="An immersive creative portfolio — a digital exhibition of imagination, motion and craft." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2329'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Space Grotesk,sans-serif' font-size='24' font-weight='700' fill='%23faf7f2'%3EKO%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════ PRELOADER ═══════════ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <svg class="preloader-mono" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(31,35,41,0.12)" stroke-width="1"/>
+      <circle cx="60" cy="60" r="52" fill="none" stroke="#1f2329" stroke-width="2"
+              stroke-dasharray="326.7" stroke-dashoffset="326.7" id="preRing"/>
+      <path d="M38 32 V88 M38 32 L82 60 L38 88" stroke="#1f2329" stroke-width="6"
+            fill="none" stroke-linecap="round" stroke-linejoin="round" id="preK"/>
+      <circle cx="84" cy="60" r="10" fill="none" stroke="#f06292" stroke-width="4" id="preO"/>
+    </svg>
+    <div class="preloader-label">KENNETH OJIMBA</div>
+    <div class="preloader-bar"><span id="preBar"></span></div>
+  </div>
+</div>
+
+<!-- ═══════════ ATMOSPHERIC ENGINE ═══════════ -->
+<canvas id="atmosphere-canvas" aria-hidden="true"></canvas>
+<div class="atmosphere-fallback" aria-hidden="true"></div>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav glass" aria-label="Primary">
+    <a href="#home" class="nav-logo" aria-label="Kenneth Ojimba — home">
+      <svg viewBox="0 0 40 40" width="28" height="28" aria-hidden="true">
+        <path d="M8 6 V34 M8 6 L30 20 L8 34" stroke="currentColor" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="31" cy="20" r="5" fill="none" stroke="#f06292" stroke-width="2.6"/>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home"    class="nav-link active">Home</a></li>
+      <li><a href="#about"   class="nav-link">About</a></li>
+      <li><a href="#works"   class="nav-link">Selected Works</a></li>
+      <li><a href="#lab"     class="nav-link">Creative Lab</a></li>
+      <li><a href="#process" class="nav-link">Process</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="fx-toggle" id="fxToggle" aria-pressed="true" aria-label="Toggle immersive effects" title="Immersive effects">FX</button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ═══════════ CH.01 ARRIVAL — HERO ═══════════ -->
+<section id="home" class="hero">
+  <div class="hero-stage" aria-hidden="true">
+    <svg class="hero-arch" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="archGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"  stop-color="#efe3d6"/>
+          <stop offset="100%" stop-color="#e8c4b4"/>
+        </linearGradient>
+      </defs>
+      <path d="M240 700 L240 320 Q240 220 340 220 Q440 220 440 320 L440 700" fill="url(#archGrad)" opacity="0.55"/>
+      <path d="M760 700 L760 280 Q760 160 900 160 Q1040 160 1040 280 L1040 700" fill="url(#archGrad)" opacity="0.4"/>
+    </svg>
+    <div class="primitive prim-a">
+      <svg viewBox="0 0 120 120"><defs><radialGradient id="pA" cx="0.35" cy="0.3" r="0.8"><stop offset="0%" stop-color="#faf7f2"/><stop offset="100%" stop-color="#d8cce8"/></radialGradient></defs><ellipse cx="60" cy="60" rx="48" ry="52" fill="url(#pA)"/><circle cx="45" cy="48" r="2" fill="#1f2329" opacity="0.35"/><circle cx="72" cy="55" r="1.6" fill="#1f2329" opacity="0.3"/><circle cx="58" cy="76" r="1.4" fill="#1f2329" opacity="0.3"/></svg>
+    </div>
+    <div class="primitive prim-b">
+      <svg viewBox="0 0 120 120"><defs><linearGradient id="pB" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#efe3d6"/><stop offset="100%" stop-color="#e8c4b4"/></linearGradient></defs><polygon points="60,10 108,100 12,100" fill="url(#pB)"/><circle cx="52" cy="70" r="1.8" fill="#1f2329" opacity="0.35"/><circle cx="72" cy="82" r="1.4" fill="#1f2329" opacity="0.3"/></svg>
+    </div>
+    <div class="primitive prim-c">
+      <svg viewBox="0 0 120 120"><defs><linearGradient id="pC" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#d8cce8"/><stop offset="100%" stop-color="#faf7f2"/></linearGradient></defs><path d="M10 60 Q60 10 110 60 L110 100 L10 100 Z" fill="url(#pC)"/><circle cx="50" cy="72" r="2" fill="#1f2329" opacity="0.3"/><circle cx="70" cy="80" r="1.4" fill="#1f2329" opacity="0.3"/></svg>
+    </div>
+    <div class="primitive prim-ring">
+      <svg viewBox="0 0 200 200"><defs><linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8d8dc" stop-opacity="0.85"/><stop offset="100%" stop-color="#e8c4b4" stop-opacity="0.4"/></linearGradient></defs><ellipse cx="100" cy="100" rx="80" ry="32" fill="none" stroke="url(#ringG)" stroke-width="6"/><ellipse cx="100" cy="100" rx="80" ry="32" fill="none" stroke="url(#ringG)" stroke-width="6" transform="rotate(60 100 100)"/></svg>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">— Chapter 01 · Arrival</p>
+    <h1 class="hero-title">
+      <span class="line">KENNETH</span>
+      <span class="line line-accent">OJIMBA</span>
+    </h1>
+    <div class="hero-meta">
+      <p class="hero-sub">Design. Motion. Imagination.</p>
+      <p class="hero-desc">Multidisciplinary creative exploring the intersection of animation, illustration, storytelling, design thinking and technology.</p>
+      <div class="hero-cta">
+        <a href="#works" class="btn btn-primary magnetic">Explore My Work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Let's Create Together</a>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-indicator" aria-label="Scroll to About">
+    <span class="scroll-line"></span>
+    <span class="scroll-label">SCROLL</span>
+  </a>
+</section>
+
+<!-- ═══════════ CH.02 DISCOVERY — ABOUT ═══════════ -->
+<section id="about" class="section about" data-chapter="2">
+  <div class="container">
+    <div class="chapter-tag"><span>— Chapter 02</span><span>Discovery</span></div>
+
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-title">A <em>multidisciplinary</em> creative.<br>Curiosity as practice.</h2>
+      </div>
+      <div class="about-portrait">
+        <div class="portrait-frame">
+          <!-- Replace with <img src="assets/images/portrait.jpg" alt="Portrait of Kenneth Ojimba"> when you have one -->
+          <div class="portrait-procedural" role="img" aria-label="Abstract portrait placeholder">
+            <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="pgrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#b8d0dd"/>
+                  <stop offset="55%" stop-color="#d8cce8"/>
+                  <stop offset="100%" stop-color="#f8d8dc"/>
+                </linearGradient>
+                <radialGradient id="pglow" cx="0.35" cy="0.3" r="0.7">
+                  <stop offset="0%" stop-color="#faf7f2" stop-opacity="0.9"/>
+                  <stop offset="100%" stop-color="#faf7f2" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="400" height="520" fill="url(#pgrad)"/>
+              <circle cx="130" cy="170" r="110" fill="url(#pglow)"/>
+              <path d="M0 420 Q 100 340 200 400 T 400 360 L 400 520 L 0 520 Z" fill="rgba(31,35,41,0.18)"/>
+              <path d="M0 460 Q 140 400 240 450 T 400 420" stroke="rgba(255,255,255,0.55)" fill="none" stroke-width="1.5"/>
+              <circle cx="300" cy="140" r="34" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1"/>
+              <circle cx="300" cy="140" r="12" fill="#f06292" opacity="0.85"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="lead">
+          I am a multidisciplinary creative driven by curiosity, imagination and the desire to solve meaningful problems. Working across animation, illustration, visual storytelling and design, I combine artistic intuition with strategic thinking to transform ideas into engaging experiences.
+        </p>
+        <p class="lead lead-2">
+          My work explores the intersection of creativity, technology and human experience — where imagination becomes a tool for innovation.
+        </p>
+      </div>
+    </div>
+
+    <div class="constellation" aria-label="Creative disciplines">
+      <div class="constellation-ring"></div>
+      <div class="discipline" data-i="0"><span>Animation & Motion Design</span></div>
+      <div class="discipline" data-i="1"><span>Illustration & Concept Art</span></div>
+      <div class="discipline" data-i="2"><span>Visual Storytelling</span></div>
+      <div class="discipline" data-i="3"><span>Graphic & Visual Design</span></div>
+      <div class="discipline" data-i="4"><span>Creative Direction</span></div>
+      <div class="discipline" data-i="5"><span>Design Thinking</span></div>
+      <div class="discipline" data-i="6"><span>Creative Problem-Solving</span></div>
+      <div class="discipline" data-i="7"><span>Creative Technology</span></div>
+      <div class="constellation-core">KO</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CH.03 EXPLORATION — SELECTED WORKS ═══════════ -->
+<section id="works" class="section works" data-chapter="3">
+  <div class="container">
+    <div class="chapter-tag"><span>— Chapter 03</span><span>Exploration</span></div>
+
+    <div class="works-head">
+      <h2 class="section-title works-title"><em>Selected</em> Works</h2>
+      <p class="works-sub">A living archive of original procedural demonstrations — ready to be replaced with real projects.</p>
+    </div>
+
+    <div class="filter-bar glass" role="tablist" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="animation">Animation</button>
+      <button class="filter" data-filter="illustration">Illustration</button>
+      <button class="filter" data-filter="design">Visual Design</button>
+      <button class="filter" data-filter="storytelling">Storytelling</button>
+      <button class="filter" data-filter="interactive">Interactive</button>
+      <button class="filter" data-filter="experiments">Experiments</button>
+    </div>
+
+    <div class="works-grid" id="worksGrid"></div>
+  </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell glass">
+    <button class="modal-close" id="modalClose" aria-label="Close project">✕</button>
+    <div class="modal-hero" id="modalHero"></div>
+    <div class="modal-body">
+      <div class="modal-meta-top"><span id="modalCat"></span><span id="modalIndex"></span></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-sections">
+        <div><h4>Overview</h4><p id="modalOverview"></p></div>
+        <div><h4>Objective</h4><p id="modalObjective"></p></div>
+        <div><h4>Challenge</h4><p id="modalChallenge"></p></div>
+        <div><h4>Process</h4><p id="modalProcess"></p></div>
+        <div><h4>Outcome</h4><p id="modalOutcome"></p></div>
+      </div>
+      <div class="modal-nav">
+        <button id="modalPrev" class="btn btn-ghost">← Previous</button>
+        <a id="modalExternal" class="btn btn-primary" href="#" target="_blank" rel="noopener">View Full Project ↗</a>
+        <button id="modalNext" class="btn btn-ghost">Next →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SHOWREEL ═══════════ -->
+<section id="showreel" class="section showreel" data-chapter="4">
+  <div class="container">
+    <div class="showreel-head">
+      <h2 class="section-title"><em>Motion</em> Showreel</h2>
+      <p>A short study in movement, timing and light.</p>
+    </div>
+    <div class="showreel-stage glass" id="showreelStage">
+      <video id="showreelVideo" class="showreel-video" playsinline muted loop preload="metadata" hidden>
+        <!-- <source src="assets/videos/showreel.mp4" type="video/mp4"> -->
+      </video>
+      <canvas id="showreelCanvas" class="showreel-canvas" aria-label="Procedural motion graphics showreel"></canvas>
+      <button class="showreel-play" id="showreelPlay" aria-label="Play showreel">
+        <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.4"/><polygon points="16,13 28,20 16,27" fill="currentColor"/></svg>
+      </button>
+      <div class="showreel-controls glass">
+        <button id="showreelPause" aria-label="Pause">⏸</button>
+        <div class="showreel-progress" id="showreelProgress"><span></span></div>
+        <button id="showreelMute" aria-label="Mute">🔇</button>
+        <button id="showreelFull" aria-label="Fullscreen">⛶</button>
+      </div>
+    </div>
+    <p class="showreel-note">A procedural motion graphics demo — plays inline. Drop a real MP4 into <code>assets/videos/</code> and set <code>CONFIG.showreel.videoUrl</code> to swap in your showreel.</p>
+  </div>
+</section>
+
+<!-- ═══════════ CH.04 EXPERIMENTATION — CREATIVE LAB ═══════════ -->
+<section id="lab" class="section lab" data-chapter="4">
+  <div class="container">
+    <div class="chapter-tag"><span>— Chapter 04</span><span>Experimentation</span></div>
+    <div class="works-head">
+      <h2 class="section-title"><em>The</em> Creative Lab</h2>
+      <p class="works-sub">Six live experiments — fully interactive, fully yours.</p>
+    </div>
+
+    <div class="lab-grid">
+
+      <article class="lab-card glass" data-lab="particles">
+        <header class="lab-head"><h3>Particle Universe</h3><span class="lab-tag">01</span></header>
+        <canvas class="lab-canvas" id="labParticles" aria-label="Particle field"></canvas>
+        <p class="lab-desc">Move through the field to attract particles. Tune density, speed and size.</p>
+        <div class="lab-controls">
+          <label>Density<input type="range" id="labPDensity" min="30" max="300" step="10" value="120"></label>
+          <label>Speed<input type="range" id="labPSpeed" min="0.2" max="2.5" step="0.1" value="1.2"></label>
+          <label>Size<input type="range" id="labPSize" min="0.5" max="3" step="0.1" value="1.4"></label>
+          <label>Hue<input type="range" id="labPHue" min="0" max="360" step="1" value="210"></label>
+          <button class="btn-mini" id="labPReset">Reset</button>
+        </div>
+      </article>
+
+      <article class="lab-card glass" data-lab="genart">
+        <header class="lab-head"><h3>Generative Art</h3><span class="lab-tag">02</span></header>
+        <canvas class="lab-canvas" id="labGenArt" aria-label="Generative artwork"></canvas>
+        <p class="lab-desc">Algorithmic compositions. Regenerate or export as PNG.</p>
+        <div class="lab-controls">
+          <label>Complexity<input type="range" id="labGComplex" min="2" max="10" step="1" value="5"></label>
+          <button class="btn-mini" id="labGRegen">Regenerate</button>
+          <button class="btn-mini" id="labGExport">Export PNG</button>
+        </div>
+      </article>
+
+      <article class="lab-card glass" data-lab="motion">
+        <header class="lab-head"><h3>Motion Playground</h3><span class="lab-tag">03</span></header>
+        <div class="lab-motion-stage" id="labMotionStage">
+          <div class="motion-ball" id="motionBall"></div>
+          <div class="motion-ground"></div>
+        </div>
+        <p class="lab-desc">Click to drop the ball. Feel squash, stretch and easing in real time.</p>
+        <div class="lab-controls">
+          <label>Easing
+            <select id="labEase">
+              <option value="cubic-bezier(0.16,1,0.3,1)">Ease Out Expo</option>
+              <option value="cubic-bezier(0.34,1.56,0.64,1)">Back Out</option>
+              <option value="cubic-bezier(0.68,-0.55,0.27,1.55)">Anticipate</option>
+            </select>
+          </label>
+          <button class="btn-mini" id="labMDrop">Drop</button>
+        </div>
+      </article>
+
+      <article class="lab-card glass" data-lab="geometry">
+        <header class="lab-head"><h3>Interactive Geometry</h3><span class="lab-tag">04</span></header>
+        <canvas class="lab-canvas" id="labGeo" aria-label="Interactive geometry"></canvas>
+        <p class="lab-desc">Move your pointer — the geometry leans toward you. Click palette to recolor.</p>
+        <div class="lab-controls">
+          <button class="btn-mini" id="labGeoPalette">Palette</button>
+        </div>
+      </article>
+
+      <article class="lab-card glass" data-lab="palette">
+        <header class="lab-head"><h3>Color Studio</h3><span class="lab-tag">05</span></header>
+        <div class="palette-strip" id="paletteStrip"></div>
+        <p class="lab-desc">Tap a swatch to copy its HEX. Generate fresh or switch to complementary, analogous, monochrome.</p>
+        <div class="lab-controls">
+          <select id="paletteMode">
+            <option value="random">Random</option>
+            <option value="complementary">Complementary</option>
+            <option value="analogous">Analogous</option>
+            <option value="monochromatic">Monochromatic</option>
+          </select>
+          <button class="btn-mini" id="labPalGen">New Palette</button>
+        </div>
+      </article>
+
+      <article class="lab-card glass" data-lab="atmosphere">
+        <header class="lab-head"><h3>Atmospheric Playground</h3><span class="lab-tag">06</span></header>
+        <canvas class="lab-canvas" id="labAtmo" aria-label="Atmospheric scene"></canvas>
+        <p class="lab-desc">Fog, light and shape — an environment you can reshape.</p>
+        <div class="lab-controls">
+          <label>Fog<input type="range" id="labAFog" min="0" max="1" step="0.05" value="0.6"></label>
+          <label>Light<input type="range" id="labALight" min="0" max="1" step="0.05" value="0.7"></label>
+          <button class="btn-mini" id="labAReset">Reset</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CH.05 UNDERSTANDING — PROCESS ═══════════ -->
+<section id="process" class="section process" data-chapter="5">
+  <div class="container">
+    <div class="chapter-tag"><span>— Chapter 05</span><span>Understanding</span></div>
+    <div class="works-head">
+      <h2 class="section-title"><em>Creative</em> Process</h2>
+      <p class="works-sub">Eight stages, one intention. Click any stage to see how the work moves.</p>
+    </div>
+
+    <div class="process-timeline" id="processTimeline" role="tablist" aria-label="Creative process stages"></div>
+
+    <div class="process-detail glass" id="processDetail" aria-live="polite">
+      <span class="process-num" id="procNum">01</span>
+      <h3 id="procTitle">Discover</h3>
+      <p id="procDesc">Understand the problem and its context.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SERVICES ═══════════ -->
+<section id="services" class="section services">
+  <div class="container">
+    <div class="works-head">
+      <h2 class="section-title"><em>Creative</em> Services</h2>
+    </div>
+    <div class="services-grid">
+      <article class="service glass"><span class="svc-ico">◎</span><h3>Animation & Motion Graphics</h3><p>Bringing stories to life through considered timing, rhythm and movement.</p></article>
+      <article class="service glass"><span class="svc-ico">✏</span><h3>Illustration & Concept Development</h3><p>Original visual ideas that give a project its first heartbeat.</p></article>
+      <article class="service glass"><span class="svc-ico">✦</span><h3>Visual Storytelling</h3><p>Turning narrative intent into sequences that resonate.</p></article>
+      <article class="service glass"><span class="svc-ico">◈</span><h3>Brand Identity & Graphic Design</h3><p>Cohesive visual systems that make a brand feel inevitable.</p></article>
+      <article class="service glass"><span class="svc-ico">◐</span><h3>Creative Direction</h3><p>Guiding the visual and conceptual arc of a project end to end.</p></article>
+      <article class="service glass"><span class="svc-ico">◇</span><h3>Design Thinking & Strategy</h3><p>Using empathic, structured problem-solving to shape direction.</p></article>
+      <article class="service glass"><span class="svc-ico">⚡</span><h3>Interactive Digital Experiences</h3><p>Playful, responsive interfaces that reward curiosity.</p></article>
+      <article class="service glass"><span class="svc-ico">✳</span><h3>Creative Technology & Experiments</h3><p>Using code as a medium for artistic exploration.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CH.06 CONNECTION — CONTACT ═══════════ -->
+<section id="contact" class="section contact" data-chapter="6">
+  <div class="container">
+    <div class="chapter-tag"><span>— Chapter 06</span><span>Connection</span></div>
+    <div class="contact-head">
+      <h2 class="section-title contact-title">Let's create something <em>extraordinary.</em></h2>
+      <p class="contact-sub">Great ideas begin with a conversation. Let's transform imagination into meaningful experiences.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form glass" id="contactForm" novalidate>
+        <label class="field"><span>Name</span><input type="text" name="name" id="cfName" required minlength="2" placeholder="Your name"><small class="err" data-for="cfName"></small></label>
+        <label class="field"><span>Email</span><input type="email" name="email" id="cfEmail" required placeholder="you@example.com"><small class="err" data-for="cfEmail"></small></label>
+        <label class="field"><span>Project Type</span>
+          <select name="type" id="cfType" required>
+            <option value="">Select…</option>
+            <option>Animation & Motion</option>
+            <option>Illustration</option>
+            <option>Visual Identity</option>
+            <option>Storytelling</option>
+            <option>Interactive Experience</option>
+            <option>Creative Technology</option>
+            <option>Other</option>
+          </select>
+          <small class="err" data-for="cfType"></small>
+        </label>
+        <label class="field"><span>Project Description</span><textarea name="desc" id="cfDesc" rows="4" required minlength="10" placeholder="Tell me a little about the project…"></textarea><small class="err" data-for="cfDesc"></small></label>
+        <button type="submit" class="btn btn-primary magnetic">Send via Email</button>
+        <button type="button" class="btn btn-ghost" id="copyInquiry">Copy Inquiry</button>
+        <p class="form-note">This form opens your email client with a prefilled message. Nothing is sent to a server — this is a static GitHub Pages site.</p>
+        <div class="form-status" id="formStatus" aria-live="polite"></div>
+      </form>
+
+      <aside class="contact-side">
+        <div class="contact-card glass">
+          <h3>Direct</h3>
+          <button class="copy-email" id="copyEmail" data-email="hello@example.com">
+            <span id="emailText">hello@example.com</span>
+            <span class="copy-hint">Click to copy</span>
+          </button>
+          <p class="muted">Replace this placeholder with your real address in <code>script.js</code>.</p>
+        </div>
+        <div class="contact-card glass">
+          <h3>Elsewhere</h3>
+          <ul class="socials" id="socials">
+            <li><a href="#" data-social="behance">Behance ↗</a></li>
+            <li><a href="#" data-social="instagram">Instagram ↗</a></li>
+            <li><a href="#" data-social="linkedin">LinkedIn ↗</a></li>
+            <li><a href="#" data-social="dribbble">Dribbble ↗</a></li>
+          </ul>
+        </div>
+        <button class="back-top btn btn-ghost" id="backTop">↑ Back to top</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+        <path d="M6 5 V27 M6 5 L22 16 L6 27" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="23" cy="16" r="4.2" fill="none" stroke="#f06292" stroke-width="2.6"/>
+      </svg>
+      <span>Kenneth Ojimba</span>
+    </div>
+    <p class="footer-tag">Where imagination meets purpose.</p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#works">Works</a><a href="#contact">Contact</a></div>
+    <p class="footer-copy">© <span id="year">2025</span> Kenneth Ojimba. All procedural artwork is generated in the browser.</p>
+  </div>
+</footer>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
